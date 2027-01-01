@@ -14,14 +14,14 @@ concurrency:
 
 jobs:
   update:
-    if: github.repository == 'aphelion31/nova'
+    if: github.repository == 'aphelionhq/nova'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Generate chart using repository-authorized star data
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/generate_star_history.py --repo aphelion31/nova --output docs/images/star-history.svg
+        run: python3 .github/scripts/generate_star_history.py --repo aphelionhq/nova --output docs/images/star-history.svg
       - name: Commit updated chart
         run: |
           if git diff --quiet -- docs/images/star-history.svg; then

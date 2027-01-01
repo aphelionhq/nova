@@ -122,13 +122,13 @@ def render_svg(repository: str, dates: list[dt.date], today: dt.date | None = No
 
 
 def self_test() -> None:
-    empty_svg = render_svg("aphelion31/nova", [], today=dt.date(2026, 11, 27))
+    empty_svg = render_svg("aphelionhq/nova", [], today=dt.date(2026, 11, 27))
     assert "<svg" in empty_svg and "</svg>" in empty_svg
     assert "0 stars" in empty_svg
     assert "+0 this week so far" in empty_svg
 
     sample = [dt.date(2026, 11, 10), dt.date(2026, 11, 26), dt.date(2026, 11, 27)]
-    filled_svg = render_svg("aphelion31/nova", sample, today=dt.date(2026, 11, 27))
+    filled_svg = render_svg("aphelionhq/nova", sample, today=dt.date(2026, 11, 27))
     assert "3 stars" in filled_svg
     assert "+2 this week so far" in filled_svg
     print("✔ generate_star_history.py self-test passed")
@@ -136,7 +136,7 @@ def self_test() -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--repo", default="aphelion31/nova")
+    parser.add_argument("--repo", default="aphelionhq/nova")
     parser.add_argument("--output", type=Path, default=Path("docs/images/star-history.svg"))
     parser.add_argument("--self-test", action="store_true")
     args = parser.parse_args()
