@@ -9,10 +9,10 @@
   Axum 0.8 + str0m 0.26 SFU + SQLite + React Router 8 PWA + UniFFI Swift/Kotlin. ~11 MiB RAM, zero external runtime.
 </p>
 
-[![Last Commit](https://img.shields.io/github/last-commit/aphelion31/nova/develop?style=flat-square&logo=github)](https://github.com/aphelion31/nova/commits/develop)
-[![GitHub Stars](https://img.shields.io/github/stars/aphelion31/nova?style=flat-square&logo=github)](https://github.com/aphelion31/nova/stargazers)
-[![Latest Release](https://img.shields.io/github/v/release/aphelion31/nova?style=flat-square&logo=github)](https://github.com/aphelion31/nova/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/aphelion31/nova/ci.yml?branch=develop&style=flat-square&logo=githubactions&label=CI)](https://github.com/aphelion31/nova/actions/workflows/ci.yml)
+[![Last Commit](https://img.shields.io/github/last-commit/aphelionhq/nova/develop?style=flat-square&logo=github)](https://github.com/aphelionhq/nova/commits/develop)
+[![GitHub Stars](https://img.shields.io/github/stars/aphelionhq/nova?style=flat-square&logo=github)](https://github.com/aphelionhq/nova/stargazers)
+[![Latest Release](https://img.shields.io/github/v/release/aphelionhq/nova?style=flat-square&logo=github)](https://github.com/aphelionhq/nova/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/aphelionhq/nova/ci.yml?branch=develop&style=flat-square&logo=githubactions&label=CI)](https://github.com/aphelionhq/nova/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](LICENSE)
 
 </div>
@@ -171,7 +171,7 @@ CLI helpers:
 
 ## Star History
 
-<a href="https://github.com/aphelion31/nova/stargazers">
+<a href="https://github.com/aphelionhq/nova/stargazers">
   <img src="docs/images/star-history.svg" alt="Nova GitHub stars over time" width="760">
 </a>
 
